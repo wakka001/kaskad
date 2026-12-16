@@ -1,0 +1,21 @@
+{
+  "name": "kaskad",
+  "version": "1.0.0",
+  "description": "ИС «КАСКАД» — учёт строительных объектов (Node.js + Express + MySQL)",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node db/setup.js",
+    "db:init": "node db/init.js",
+    "db:seed": "node db/init.js --seed",
+    "db:transfer": "node db/transfer.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0"
+  }
+}
